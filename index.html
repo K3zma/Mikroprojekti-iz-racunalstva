@@ -4,21 +4,24 @@
 <head>
     <style>
         .hero {
-            padding-left: 75px;
+            margin-left: 75px;
             margin-top: 50px;
-            font-family: "Poppins", sans-serif;
+            font-family: 'Poppins', sans-serif;
             font-size: 150%;
         }
+
         .about-me {
             margin-left: 75px;
             margin-top: 50px;
-            font-family: "Poppins", sans-serif;
+            font-family: 'Poppins', sans-serif;
         }
+
         .naslov {
             margin-top: 100px;
             font-size: 170%;
 
         }
+
         .hero-right {
             float: right;
         }
@@ -26,13 +29,77 @@
         .hero-left {
             float: left;
         }
+
+        .button {
+            width: 220px;
+            height: 64px;
+            border-radius: 4px;
+            border: 2px solid #feb633;
+            padding: 14px 40px 15px 40px;
+            color: #feb633;
+            font-family: 'Poppins', sans-serif;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 35px;
+            text-decoration: none;
+            margin-top: 100px;
+        }
+
+        .buttonopp {
+            width: 220px;
+            height: 64px;
+            border-radius: 4px;
+            border: 2px solid #feb633;
+            background-color: #feb633;
+            padding: 14px 40px 15px 40px;
+            color: #e0dfdb;
+            font-family: 'Poppins', sans-serif;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 35px;
+            text-decoration: none;
+            margin-top: 100px;
+        }
+
+        .hello {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            color: #feb633;
+            font-size: 170%;
+        }
+
+        .hellowhite {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            color: #e0dfdb;
+            margin-left: 75px;
+        }
+
+        .maintext {
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            color: #767c83;
+            line-height: 1.6;
+            letter-spacing: 0;
+        }
+
+        .link {
+            color: #dbd9d4;
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            word-spacing: 30px;
+            margin-right: 30px;
+        }
     </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>John Doe</title>
 </head>
 
-<body>
+<body bgcolor="#2B2B2B">
 
     <header>
         <div class="logo">
@@ -40,37 +107,47 @@
                 <img src="assets/img/J..svg" alt="logo">
             </a>
         </div>
-        <nav>
-            <a href="">About me </a>
-            <a href="">Portfolio </a>
-            <a href="">Services </a>
-            <a href="">Contact </a>
+        <nav style="float: right;">
+            <a class="link" href="">About </a>
+            <a class="link" href="">Portfolio </a>
+            <a class="link" href="">Services </a>
+            <a class="link" href="">Contact </a>
 
         </nav>
     </header>
 
     <section class="hero">
         <div class="hero-left">
-            <h6>&ndash;&nbsp; HELLO</h6>
-            <h1>I'm <span>John Doe</span></h1>
-            <p>This is my bery own first page that I made during the CII course</p>
-            <a href="">Contact me</a>
+            <h6 class="maintext">&ndash;&nbsp; HELLO</h6>
+            <h1 class="hello">I'm <span>John Doe</span></h1>
+            <p class="maintext">This is my bery own first page that I made during the CII course</p>
+            <nav style="margin-top: 75px;">
+                <a class="button" href="">Contact me</a>
+            </nav>
         </div>
         <div class="hero-right">
             <img src="assets/img/hero_img 1.png" alt="John Doe">
         </div>
     </section>
 
-    <section class="about-me">
+    <section class="hellowhite">
         <div class="hero-left">
             <h1 class="naslov">ABOUT ME</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-            magna aliqua. <br> Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-            commodo consequat. <br> Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
-            nulla pariatur.
-        </p>
+            <p class="maintext">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                incididunt ut labore et
+                dolore
+                magna aliqua. <br> Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+                ea
+                commodo consequat. <br> Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                fugiat
+                nulla pariatur.
+            </p>
+            <nav style="margin-top: 75px;">
+                <a class="button" style=" margin-right: 35px;" href="">Download CV</a>
+                <a class="button" href="">View works</a>
+            </nav>
         </div>
-        
+
     </section>
 
 </body>
